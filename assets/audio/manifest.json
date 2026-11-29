@@ -1,0 +1,1206 @@
+{
+  "version": 1,
+  "totalBytes": 24039184,
+  "sounds": {
+    "amb.cellars": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_cellars_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.crypt": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_crypt_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.fair.day": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_fair_day_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.fair.night": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_fair_night_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.goblins.day": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_goblins_day_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.goblins.night": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_goblins_night_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.habor.day": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_habor_day_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.habor.night": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_habor_night_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.haborwood": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_haborwood_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.orfdungeon": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_orfdungeon_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.orfgart.day": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_orfgart_day_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.orfgart.night": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_orfgart_night_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 40.15
+    },
+    "amb.swamp.day": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_swamp_day_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.swamp.night": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_swamp_night_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.torch": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_torch_1.mp3"
+      ],
+      "gain": 0.7,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 37.15
+    },
+    "amb.tower": {
+      "bus": "ambience",
+      "files": [
+        "amb2/amb_tower_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.village.day": {
+      "bus": "ambience",
+      "files": [
+        "amb/amb_village_day_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "amb.village.night": {
+      "bus": "ambience",
+      "files": [
+        "amb/amb_village_night_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 42.15
+    },
+    "block.shield": {
+      "bus": "sfx",
+      "files": [
+        "synth/block_shield_1.mp3",
+        "synth/block_shield_2.mp3",
+        "synth/block_shield_3.mp3",
+        "synth/block_shield_4.mp3",
+        "synth/block_shield_5.mp3",
+        "synth/block_shield_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.03,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "boss.phase": {
+      "bus": "sfx",
+      "files": [
+        "fx/boss_phase_1.mp3"
+      ],
+      "maxVoices": 1,
+      "gain": 1
+    },
+    "boss.roar": {
+      "bus": "sfx",
+      "files": [
+        "fx/boss_roar_1.mp3"
+      ],
+      "maxVoices": 1,
+      "gain": 1
+    },
+    "boss.stomp": {
+      "bus": "sfx",
+      "files": [
+        "fx/boss_stomp_1.mp3"
+      ],
+      "maxVoices": 1,
+      "gain": 1.1
+    },
+    "death.beast": {
+      "bus": "sfx",
+      "files": [
+        "synth/death_beast_1.mp3",
+        "synth/death_beast_2.mp3",
+        "synth/death_beast_3.mp3",
+        "synth/death_beast_4.mp3",
+        "synth/death_beast_5.mp3",
+        "synth/death_beast_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.03,
+      "maxVoices": 2
+    },
+    "death.bones": {
+      "bus": "sfx",
+      "files": [
+        "synth/death_bones_1.mp3",
+        "synth/death_bones_2.mp3",
+        "synth/death_bones_3.mp3",
+        "synth/death_bones_4.mp3",
+        "synth/death_bones_5.mp3",
+        "synth/death_bones_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.03,
+      "maxVoices": 2
+    },
+    "death.fall": {
+      "bus": "sfx",
+      "files": [
+        "synth/death_fall_1.mp3",
+        "synth/death_fall_2.mp3",
+        "synth/death_fall_3.mp3",
+        "synth/death_fall_4.mp3",
+        "synth/death_fall_5.mp3",
+        "synth/death_fall_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.03,
+      "maxVoices": 2
+    },
+    "death.slime": {
+      "bus": "sfx",
+      "files": [
+        "synth/death_slime_1.mp3",
+        "synth/death_slime_2.mp3",
+        "synth/death_slime_3.mp3",
+        "synth/death_slime_4.mp3",
+        "synth/death_slime_5.mp3",
+        "synth/death_slime_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.03,
+      "maxVoices": 2
+    },
+    "fx.howl": {
+      "bus": "sfx",
+      "files": [
+        "fx/fx_howl_1.mp3"
+      ],
+      "maxVoices": 1,
+      "gain": 0.95
+    },
+    "fx.transform": {
+      "bus": "sfx",
+      "files": [
+        "fx/fx_transform_1.mp3"
+      ],
+      "maxVoices": 1,
+      "gain": 1
+    },
+    "hero.assassin.f": {
+      "bus": "voice",
+      "files": [
+        "hero/hero_assassin_f_1.mp3",
+        "hero/hero_assassin_f_2.mp3",
+        "hero/hero_assassin_f_3.mp3",
+        "hero/hero_assassin_f_4.mp3",
+        "hero/hero_assassin_f_5.mp3",
+        "hero/hero_assassin_f_6.mp3",
+        "hero/hero_assassin_f_7.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1,
+      "minGap": 0.2
+    },
+    "hero.assassin.m": {
+      "bus": "voice",
+      "files": [
+        "hero/hero_assassin_m_1.mp3",
+        "hero/hero_assassin_m_2.mp3",
+        "hero/hero_assassin_m_3.mp3",
+        "hero/hero_assassin_m_4.mp3",
+        "hero/hero_assassin_m_5.mp3",
+        "hero/hero_assassin_m_6.mp3",
+        "hero/hero_assassin_m_7.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1,
+      "minGap": 0.2
+    },
+    "hero.berserk.f": {
+      "bus": "voice",
+      "files": [
+        "hero/hero_berserk_f_1.mp3",
+        "hero/hero_berserk_f_2.mp3",
+        "hero/hero_berserk_f_3.mp3",
+        "hero/hero_berserk_f_4.mp3",
+        "hero/hero_berserk_f_5.mp3",
+        "hero/hero_berserk_f_6.mp3",
+        "hero/hero_berserk_f_7.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1,
+      "minGap": 0.2
+    },
+    "hero.berserk.m": {
+      "bus": "voice",
+      "files": [
+        "hero/hero_berserk_m_1.mp3",
+        "hero/hero_berserk_m_2.mp3",
+        "hero/hero_berserk_m_3.mp3",
+        "hero/hero_berserk_m_4.mp3",
+        "hero/hero_berserk_m_5.mp3",
+        "hero/hero_berserk_m_6.mp3",
+        "hero/hero_berserk_m_7.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1,
+      "minGap": 0.2
+    },
+    "hero.mage.f": {
+      "bus": "voice",
+      "files": [
+        "hero/hero_mage_f_1.mp3",
+        "hero/hero_mage_f_2.mp3",
+        "hero/hero_mage_f_3.mp3",
+        "hero/hero_mage_f_4.mp3",
+        "hero/hero_mage_f_5.mp3",
+        "hero/hero_mage_f_6.mp3",
+        "hero/hero_mage_f_7.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1,
+      "minGap": 0.2
+    },
+    "hero.mage.m": {
+      "bus": "voice",
+      "files": [
+        "hero/hero_mage_m_1.mp3",
+        "hero/hero_mage_m_2.mp3",
+        "hero/hero_mage_m_3.mp3",
+        "hero/hero_mage_m_4.mp3",
+        "hero/hero_mage_m_5.mp3",
+        "hero/hero_mage_m_6.mp3",
+        "hero/hero_mage_m_7.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1,
+      "minGap": 0.2
+    },
+    "hero.warrior.f": {
+      "bus": "voice",
+      "files": [
+        "hero/hero_warrior_f_1.mp3",
+        "hero/hero_warrior_f_2.mp3",
+        "hero/hero_warrior_f_3.mp3",
+        "hero/hero_warrior_f_4.mp3",
+        "hero/hero_warrior_f_5.mp3",
+        "hero/hero_warrior_f_6.mp3",
+        "hero/hero_warrior_f_7.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1,
+      "minGap": 0.2
+    },
+    "hero.warrior.m": {
+      "bus": "voice",
+      "files": [
+        "hero/hero_warrior_m_1.mp3",
+        "hero/hero_warrior_m_2.mp3",
+        "hero/hero_warrior_m_3.mp3",
+        "hero/hero_warrior_m_4.mp3",
+        "hero/hero_warrior_m_5.mp3",
+        "hero/hero_warrior_m_6.mp3",
+        "hero/hero_warrior_m_7.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1,
+      "minGap": 0.2
+    },
+    "hit.arrow": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_arrow_1.mp3",
+        "synth/hit_arrow_2.mp3",
+        "synth/hit_arrow_3.mp3",
+        "synth/hit_arrow_4.mp3",
+        "synth/hit_arrow_5.mp3",
+        "synth/hit_arrow_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "hit.axe": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_axe_1.mp3",
+        "synth/hit_axe_2.mp3",
+        "synth/hit_axe_3.mp3",
+        "synth/hit_axe_4.mp3",
+        "synth/hit_axe_5.mp3",
+        "synth/hit_axe_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "hit.bite": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_bite_1.mp3",
+        "synth/hit_bite_2.mp3",
+        "synth/hit_bite_3.mp3",
+        "synth/hit_bite_4.mp3",
+        "synth/hit_bite_5.mp3",
+        "synth/hit_bite_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.05,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "hit.blunt": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_blunt_1.mp3",
+        "synth/hit_blunt_2.mp3",
+        "synth/hit_blunt_3.mp3",
+        "synth/hit_blunt_4.mp3",
+        "synth/hit_blunt_5.mp3",
+        "synth/hit_blunt_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "hit.bone": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_bone_1.mp3",
+        "synth/hit_bone_2.mp3",
+        "synth/hit_bone_3.mp3",
+        "synth/hit_bone_4.mp3",
+        "synth/hit_bone_5.mp3",
+        "synth/hit_bone_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.05,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "hit.claw": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_claw_1.mp3",
+        "synth/hit_claw_2.mp3",
+        "synth/hit_claw_3.mp3",
+        "synth/hit_claw_4.mp3",
+        "synth/hit_claw_5.mp3",
+        "synth/hit_claw_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.05,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "hit.dagger": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_dagger_1.mp3",
+        "synth/hit_dagger_2.mp3",
+        "synth/hit_dagger_3.mp3",
+        "synth/hit_dagger_4.mp3",
+        "synth/hit_dagger_5.mp3",
+        "synth/hit_dagger_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "hit.hurt": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_hurt_1.mp3",
+        "synth/hit_hurt_2.mp3",
+        "synth/hit_hurt_3.mp3",
+        "synth/hit_hurt_4.mp3",
+        "synth/hit_hurt_5.mp3",
+        "synth/hit_hurt_6.mp3"
+      ],
+      "gain": 0.9,
+      "jitter": 0.04,
+      "minGap": 0.05,
+      "maxVoices": 2
+    },
+    "hit.magic": {
+      "bus": "sfx",
+      "files": [
+        "combat/hit_magic_1.mp3"
+      ],
+      "gain": 0.95,
+      "jitter": 0.1,
+      "minGap": 0.08,
+      "maxVoices": 3
+    },
+    "hit.slime": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_slime_1.mp3",
+        "synth/hit_slime_2.mp3",
+        "synth/hit_slime_3.mp3",
+        "synth/hit_slime_4.mp3",
+        "synth/hit_slime_5.mp3",
+        "synth/hit_slime_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.05,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "hit.sword": {
+      "bus": "sfx",
+      "files": [
+        "synth/hit_sword_1.mp3",
+        "synth/hit_sword_2.mp3",
+        "synth/hit_sword_3.mp3",
+        "synth/hit_sword_4.mp3",
+        "synth/hit_sword_5.mp3",
+        "synth/hit_sword_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "item.drink": {
+      "bus": "sfx",
+      "files": [
+        "fx/item_drink_1.mp3"
+      ],
+      "maxVoices": 2,
+      "gain": 1
+    },
+    "loot.chest": {
+      "bus": "sfx",
+      "files": [
+        "fx/loot_chest_1.mp3"
+      ],
+      "maxVoices": 2,
+      "gain": 1
+    },
+    "loot.door": {
+      "bus": "sfx",
+      "files": [
+        "fx/loot_door_1.mp3"
+      ],
+      "maxVoices": 2,
+      "gain": 1
+    },
+    "loot.key": {
+      "bus": "sfx",
+      "files": [
+        "fx/loot_key_1.mp3"
+      ],
+      "maxVoices": 2,
+      "gain": 1
+    },
+    "miss.whoosh": {
+      "bus": "sfx",
+      "files": [
+        "combat/miss_whoosh_1.mp3",
+        "combat/miss_whoosh_2.mp3",
+        "combat/miss_whoosh_3.mp3",
+        "combat/miss_whoosh_4.mp3",
+        "combat/miss_whoosh_5.mp3",
+        "combat/miss_whoosh_6.mp3"
+      ],
+      "gain": 0.95,
+      "jitter": 0.08,
+      "minGap": 0.05,
+      "maxVoices": 3
+    },
+    "music.arena": {
+      "bus": "music",
+      "files": [
+        "music/music_arena_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 47.64
+    },
+    "music.battle_a": {
+      "bus": "music",
+      "files": [
+        "music/music_battle_a_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 60.58
+    },
+    "music.battle_b": {
+      "bus": "music",
+      "files": [
+        "music/music_battle_b_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 62.29
+    },
+    "music.boss": {
+      "bus": "music",
+      "files": [
+        "music/music_boss_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 59.15
+    },
+    "music.cellars": {
+      "bus": "music",
+      "files": [
+        "music/music_cellars_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 46.15
+    },
+    "music.crypt": {
+      "bus": "music",
+      "files": [
+        "music/music_crypt_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 46.58
+    },
+    "music.fair": {
+      "bus": "music",
+      "files": [
+        "music/music_fair_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 47.52
+    },
+    "music.goblins": {
+      "bus": "music",
+      "files": [
+        "music/music_goblins_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 48.15
+    },
+    "music.habor": {
+      "bus": "music",
+      "files": [
+        "music/music_habor_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 56.15
+    },
+    "music.haborwood": {
+      "bus": "music",
+      "files": [
+        "music/music_haborwood_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 61.24
+    },
+    "music.orfdungeon": {
+      "bus": "music",
+      "files": [
+        "music/music_orfdungeon_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 47
+    },
+    "music.orfgart": {
+      "bus": "music",
+      "files": [
+        "music/music_orfgart_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 51.14
+    },
+    "music.swamp": {
+      "bus": "music",
+      "files": [
+        "music/music_swamp_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 55.15
+    },
+    "music.tower": {
+      "bus": "music",
+      "files": [
+        "music/music_tower_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 54.15
+    },
+    "music.village.day": {
+      "bus": "music",
+      "files": [
+        "music/music_village_day_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 72.19
+    },
+    "music.village.day_b": {
+      "bus": "music",
+      "files": [
+        "music/music_village_day_b_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 82.26
+    },
+    "music.village.night": {
+      "bus": "music",
+      "files": [
+        "music/music_village_night_1.mp3"
+      ],
+      "gain": 1,
+      "loop": true,
+      "loopStart": 0.15,
+      "loopEnd": 60.15
+    },
+    "ritual.chant": {
+      "bus": "sfx",
+      "files": [
+        "fx/ritual_chant_1.mp3"
+      ],
+      "maxVoices": 1,
+      "gain": 0.8
+    },
+    "shot.bow": {
+      "bus": "sfx",
+      "files": [
+        "combat/shot_bow_1.mp3",
+        "combat/shot_bow_2.mp3",
+        "combat/shot_bow_3.mp3"
+      ],
+      "jitter": 0.07,
+      "minGap": 0.05,
+      "maxVoices": 3,
+      "gain": 1
+    },
+    "spell.arcane": {
+      "bus": "sfx",
+      "files": [
+        "fx/spell_arcane_1.mp3"
+      ],
+      "maxVoices": 3,
+      "gain": 1
+    },
+    "spell.barrier": {
+      "bus": "sfx",
+      "files": [
+        "fx/spell_barrier_1.mp3"
+      ],
+      "maxVoices": 2,
+      "gain": 0.9
+    },
+    "spell.blink": {
+      "bus": "sfx",
+      "files": [
+        "fx/spell_blink_1.mp3"
+      ],
+      "maxVoices": 2,
+      "gain": 1
+    },
+    "spell.fire": {
+      "bus": "sfx",
+      "files": [
+        "fx/spell_fire_1.mp3"
+      ],
+      "maxVoices": 3,
+      "gain": 1
+    },
+    "spell.heal": {
+      "bus": "sfx",
+      "files": [
+        "fx/spell_heal_1.mp3"
+      ],
+      "maxVoices": 2,
+      "gain": 0.9
+    },
+    "spell.ice": {
+      "bus": "sfx",
+      "files": [
+        "fx/spell_ice_1.mp3"
+      ],
+      "maxVoices": 3,
+      "gain": 1
+    },
+    "spell.summon": {
+      "bus": "sfx",
+      "files": [
+        "fx/spell_summon_1.mp3"
+      ],
+      "maxVoices": 1,
+      "gain": 0.95
+    },
+    "status.stun": {
+      "bus": "sfx",
+      "files": [
+        "fx/status_stun_1.mp3"
+      ],
+      "maxVoices": 2,
+      "gain": 0.9
+    },
+    "step.cobble": {
+      "bus": "sfx",
+      "files": [
+        "step/step_cobble_1.mp3",
+        "step/step_cobble_2.mp3",
+        "step/step_cobble_3.mp3",
+        "step/step_cobble_4.mp3",
+        "step/step_cobble_5.mp3",
+        "step/step_cobble_6.mp3"
+      ],
+      "gain": 1.25,
+      "jitter": 0.07,
+      "minGap": 0.12,
+      "maxVoices": 4
+    },
+    "step.dirt": {
+      "bus": "sfx",
+      "files": [
+        "step/step_dirt_1.mp3",
+        "step/step_dirt_2.mp3",
+        "step/step_dirt_3.mp3",
+        "step/step_dirt_4.mp3",
+        "step/step_dirt_5.mp3",
+        "step/step_dirt_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.07,
+      "minGap": 0.12,
+      "maxVoices": 4
+    },
+    "step.grass": {
+      "bus": "sfx",
+      "files": [
+        "step/step_grass_1.mp3",
+        "step/step_grass_2.mp3",
+        "step/step_grass_3.mp3",
+        "step/step_grass_4.mp3",
+        "step/step_grass_5.mp3",
+        "step/step_grass_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.07,
+      "minGap": 0.12,
+      "maxVoices": 4
+    },
+    "step.sand": {
+      "bus": "sfx",
+      "files": [
+        "step/step_sand_1.mp3",
+        "step/step_sand_2.mp3",
+        "step/step_sand_3.mp3",
+        "step/step_sand_4.mp3",
+        "step/step_sand_5.mp3",
+        "step/step_sand_6.mp3"
+      ],
+      "gain": 1.1,
+      "jitter": 0.07,
+      "minGap": 0.12,
+      "maxVoices": 4
+    },
+    "step.stone": {
+      "bus": "sfx",
+      "files": [
+        "step/step_stone_1.mp3",
+        "step/step_stone_2.mp3",
+        "step/step_stone_3.mp3",
+        "step/step_stone_4.mp3",
+        "step/step_stone_5.mp3",
+        "step/step_stone_6.mp3"
+      ],
+      "gain": 1.2,
+      "jitter": 0.07,
+      "minGap": 0.12,
+      "maxVoices": 4
+    },
+    "step.water": {
+      "bus": "sfx",
+      "files": [
+        "step/step_water_1.mp3",
+        "step/step_water_2.mp3",
+        "step/step_water_3.mp3",
+        "step/step_water_4.mp3",
+        "step/step_water_5.mp3",
+        "step/step_water_6.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.07,
+      "minGap": 0.12,
+      "maxVoices": 4
+    },
+    "step.wood": {
+      "bus": "sfx",
+      "files": [
+        "step/step_wood_1.mp3",
+        "step/step_wood_2.mp3",
+        "step/step_wood_3.mp3",
+        "step/step_wood_4.mp3",
+        "step/step_wood_5.mp3",
+        "step/step_wood_6.mp3"
+      ],
+      "gain": 1.1,
+      "jitter": 0.07,
+      "minGap": 0.12,
+      "maxVoices": 4
+    },
+    "sting.defeat": {
+      "bus": "music",
+      "files": [
+        "sting/sting_defeat_1.mp3"
+      ],
+      "maxVoices": 1,
+      "gain": 1
+    },
+    "sting.victory": {
+      "bus": "music",
+      "files": [
+        "sting/sting_victory_1.mp3"
+      ],
+      "maxVoices": 1,
+      "gain": 1
+    },
+    "ui.click": {
+      "bus": "ui",
+      "files": [
+        "ui/ui_click_1.mp3",
+        "ui/ui_click_2.mp3",
+        "ui/ui_click_3.mp3",
+        "ui/ui_click_4.mp3",
+        "ui/ui_click_5.mp3",
+        "ui/ui_click_6.mp3"
+      ],
+      "gain": 1.4,
+      "jitter": 0.04,
+      "maxVoices": 4,
+      "minGap": 0.02
+    },
+    "ui.coins": {
+      "bus": "ui",
+      "files": [
+        "synth/ui_coins_1.mp3",
+        "synth/ui_coins_2.mp3",
+        "synth/ui_coins_3.mp3",
+        "synth/ui_coins_4.mp3",
+        "synth/ui_coins_5.mp3",
+        "synth/ui_coins_6.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 3
+    },
+    "ui.deny": {
+      "bus": "ui",
+      "files": [
+        "ui/ui_deny_1.mp3"
+      ],
+      "gain": 0.9,
+      "maxVoices": 1
+    },
+    "ui.equip": {
+      "bus": "ui",
+      "files": [
+        "ui/ui_equip_1.mp3"
+      ],
+      "gain": 1.2,
+      "maxVoices": 2
+    },
+    "ui.item": {
+      "bus": "ui",
+      "files": [
+        "synth/ui_item_1.mp3",
+        "synth/ui_item_2.mp3",
+        "synth/ui_item_3.mp3",
+        "synth/ui_item_4.mp3",
+        "synth/ui_item_5.mp3",
+        "synth/ui_item_6.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 3
+    },
+    "ui.level_up": {
+      "bus": "ui",
+      "files": [
+        "ui/ui_level_up_1.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1
+    },
+    "ui.quest_done": {
+      "bus": "ui",
+      "files": [
+        "ui/ui_quest_done_1.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1
+    },
+    "ui.quest_new": {
+      "bus": "ui",
+      "files": [
+        "ui/ui_quest_new_1.mp3"
+      ],
+      "gain": 1,
+      "maxVoices": 1
+    },
+    "ui.window_close": {
+      "bus": "ui",
+      "files": [
+        "ui/ui_window_close_1.mp3"
+      ],
+      "gain": 0.9,
+      "maxVoices": 2
+    },
+    "ui.window_open": {
+      "bus": "ui",
+      "files": [
+        "ui/ui_window_open_1.mp3"
+      ],
+      "gain": 1.4,
+      "maxVoices": 2
+    },
+    "voice.babble.1": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_1_1.mp3",
+        "voice/voice_babble_1_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    },
+    "voice.babble.10": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_10_1.mp3",
+        "voice/voice_babble_10_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    },
+    "voice.babble.2": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_2_1.mp3",
+        "voice/voice_babble_2_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    },
+    "voice.babble.3": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_3_1.mp3",
+        "voice/voice_babble_3_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    },
+    "voice.babble.4": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_4_1.mp3",
+        "voice/voice_babble_4_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    },
+    "voice.babble.5": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_5_1.mp3",
+        "voice/voice_babble_5_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    },
+    "voice.babble.6": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_6_1.mp3",
+        "voice/voice_babble_6_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    },
+    "voice.babble.7": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_7_1.mp3",
+        "voice/voice_babble_7_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    },
+    "voice.babble.8": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_8_1.mp3",
+        "voice/voice_babble_8_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    },
+    "voice.babble.9": {
+      "bus": "voice",
+      "files": [
+        "voice/voice_babble_9_1.mp3",
+        "voice/voice_babble_9_2.mp3"
+      ],
+      "gain": 1,
+      "jitter": 0.04,
+      "maxVoices": 2,
+      "minGap": 0.25
+    }
+  }
+}
